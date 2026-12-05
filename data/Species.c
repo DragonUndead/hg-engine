@@ -19968,7 +19968,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 125,
                 .speed = 81,
             },
-            .types = { TYPE_WATER, TYPE_WATER },
+            .types = { TYPE_WATER, TYPE_FAIRY },
             .catchRate = 60,
             .baseExpRewardPadding = 0,
             .evYields = {
