@@ -10124,7 +10124,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
 
     [SPECIES_SKIDDO] = {
         .entries = {
-            { EVO_LEVEL, 32, SPECIES_GOGOAT },
+            { EVO_LEVEL, 36, SPECIES_GOGOAT },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
