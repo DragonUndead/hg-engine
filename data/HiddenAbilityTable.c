@@ -1485,4 +1485,5 @@ const u16 UNUSED HiddenAbilityTable[] =
     [SPECIES_ROTOM_MOW                   ] = ABILITY_NONE,
     [SPECIES_GIRATINA_ORIGIN             ] = ABILITY_TELEPATHY,
     [SPECIES_PICHU_SPIKY_EAR             ] = ABILITY_NONE,
+    [SPECIES_MEGA_TYPHLOSION             ] = ABILITY_NONE,
 };

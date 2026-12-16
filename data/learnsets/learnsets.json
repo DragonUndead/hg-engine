@@ -28289,7 +28289,12 @@
       "MOVE_WILD_CHARGE",
       "MOVE_WILL_O_WISP",
       "MOVE_WORK_UP",
-      "MOVE_ZEN_HEADBUTT"
+      "MOVE_ZEN_HEADBUTT",
+      "MOVE_ZAP_CANNON",
+      "MOVE_THUNDER_FANG",
+      "MOVE_THUNDERBOLT",
+      "MOVE_DISCHARGE",
+      "MOVE_SHOCK_WAVE"
     ],
     "EggMoves": [
       "MOVE_DOUBLE_KICK",

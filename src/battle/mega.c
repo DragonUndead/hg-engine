@@ -161,6 +161,12 @@ const struct MegaStruct sMegaTable[] = {
         .baseForm = 0,
     },
     {
+        .monindex = SPECIES_TYPHLOSION,
+        .itemindex = ITEM_TYPHLOSIONITE,
+        .targetForm = 2,
+        .baseForm = 0,
+    },
+    {
         .monindex = SPECIES_FERALIGATR,
         .itemindex = ITEM_FERALIGITE,
         .targetForm = 1,

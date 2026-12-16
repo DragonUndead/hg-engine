@@ -1543,4 +1543,5 @@ const HeightTableEntry __data[] =
     [SPECIES_ROTOM_MOW] = { 6, 6, 7, 7 },
     [SPECIES_GIRATINA_ORIGIN] = { 0, 0, 0, 0 },
     [SPECIES_PICHU_SPIKY_EAR] = { 8, 8, 22, 22 },
+    [SPECIES_MEGA_TYPHLOSION] = { 0, 0, 0, 0 },
 };

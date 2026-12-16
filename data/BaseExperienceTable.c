@@ -1478,4 +1478,5 @@ const u16 UNUSED BaseExperienceTable[] =
     [SPECIES_ROTOM_MOW                      ] = 182,
     [SPECIES_GIRATINA_ORIGIN                ] = 340,
     [SPECIES_PICHU_SPIKY_EAR                ] = 41,
+    [SPECIES_MEGA_TYPHLOSION                ] = 267,
 };

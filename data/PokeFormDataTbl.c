@@ -858,6 +858,9 @@ const u16 UNUSED PokeFormDataTbl[][32] =
     },
     [SPECIES_TYPHLOSION] = {
         SPECIES_TYPHLOSION_HISUIAN,
+    #ifdef MEGA_EVOLUTIONS
+        NEEDS_REVERSION | SPECIES_MEGA_TYPHLOSION,
+    #endif
     },
     [SPECIES_QWILFISH] = {
         SPECIES_QWILFISH_HISUIAN,

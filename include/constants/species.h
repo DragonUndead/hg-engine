@@ -1657,13 +1657,11 @@
 
 #define MAX_SPECIES_CANONICAL_FORM_NUM (MAX_SPECIES_LEGACY_FORM_NUM)
 
-// define your fakemons right here like this
+// Custom Pokemon forms
 
-// #define SPECIES_FAKEMON_FORM1 (MAX_SPECIES_CANONICAL_FORM_NUM + 1)
-// #define SPECIES_FAKEMON_FORM2 (MAX_SPECIES_CANONICAL_FORM_NUM + 2)
-// etc...
+#define SPECIES_MEGA_TYPHLOSION (MAX_SPECIES_CANONICAL_FORM_NUM + 1)
 
-#define MAX_SPECIES_INCLUDING_FORMS (MAX_SPECIES_CANONICAL_FORM_NUM)
+#define MAX_SPECIES_INCLUDING_FORMS (SPECIES_MEGA_TYPHLOSION)
 
 // these forms are not "real forms" that need full movesets,
 // but are used as constants for overworld mons that aren't significant form differences that require different entries
