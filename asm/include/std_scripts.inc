@@ -269,6 +269,7 @@
 .equ std_itemball_d03r0103_electirizer, 7253
 .equ std_itemball_d03r0103_black_sludge, 7254
 .equ std_itemball_variadic, 7255
+.equ std_itemball_mawilite, 7256
 
 .equ std_hiddenitem_t20_potion, 8000
 .equ std_hiddenitem_r29_r30_t21_nugget, 8001
